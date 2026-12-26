@@ -2,7 +2,7 @@
 
 A mobile app that reads an administrative letter (tax notice, CAF, Assurance Maladie, fines...) and turns it into
 a deadline the user can't miss. Prototype (Flutter, Python, Firestore, Claude). Live: app on Vercel, backend on
-Render, Firebase `plii-ba3d8` with App Check enforced (state and URLs in `HANDOFF.md`).
+Render, Firebase `plii-ba3d8` with App Check enforced (state and URLs in `HANDOFF.md`, local only).
 UI text is French; code, comments and docs are English.
 
 ## Layout

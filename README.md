@@ -141,9 +141,9 @@ Without `ANTHROPIC_API_KEY` the backend uses the rule extractor. The add screen 
 
 | Part | Command | Today |
 |---|---|---|
-| Backend | `uv run ruff check . && uv run ruff format --check . && uv run pytest` | 100 tests |
-| Firestore rules | `npm test` (emulator) | 27 tests |
-| App | `dart format --set-exit-if-changed lib test && flutter analyze && flutter test` | 52 tests |
+| Backend | `uv run ruff check . && uv run ruff format --check . && uv run pytest` | 140 tests |
+| Firestore rules | `npm test` (emulator) | 29 tests |
+| App | `dart format --set-exit-if-changed lib test && flutter analyze && flutter test` | 153 tests |
 | Eval | `uv run python -m evals.run --extracteur regle --split test` | see above |
 
 [.gitlab-ci.yml](.gitlab-ci.yml) runs each part when it changes, plus GitLab secret detection. The paid Claude
@@ -170,6 +170,5 @@ Firebase ID token. The service account needs no Firestore role: the backend neve
 
 ## Next
 
-- Run the Claude eval on `test`, then compare effort `low` and `medium` on cost and silent errors.
 - Reminders: FCM push at D-7 and D-1, from a Cloud Run job triggered by Cloud Scheduler.
 - Test the PDF and photo paths with synthetic scans.
