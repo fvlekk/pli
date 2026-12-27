@@ -24,3 +24,7 @@ ui-debug.log
 *.key
 service-account*.json
 backend/evals/resultats/
+
+# Working notes, local only
+HANDOFF.md
+audits/
